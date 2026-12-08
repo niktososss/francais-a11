@@ -5,11 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#183b37">
   <meta name="description" content="Интерактивная подготовка к A1.1: Dossier 0 и Dossier 1, грамматика, словарь, аудирование и пробные тесты.">
-  <title>Élan · Français A1.1</title>
+  <title>Élan · Français A1.1 &amp; bases A1</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css">
-  <script defer src="data.js"></script>
-  <script defer src="app.js"></script>
+  <link rel="stylesheet" href="styles.css?v=3">
+  <script defer src="data.js?v=3"></script>
+  <script defer src="d1-audio.js?v=3"></script>
+  <script defer src="reference-data.js?v=3"></script>
+  <script defer src="reference-audio.js?v=3"></script>
+  <script defer src="reference-ui.js?v=3"></script>
+  <script defer src="app.js?v=3"></script>
 </head>
 <body>
   <a class="skip" href="#main">Перейти к содержанию</a>
@@ -22,17 +26,21 @@
         <a href="#lessons" data-nav="lessons"><span class="nav-icon">▤</span> Теория</a>
         <a href="#practice" data-nav="practice"><span class="nav-icon">✎</span> Тренажёр</a>
         <a href="#vocab" data-nav="vocab"><span class="nav-icon">▥</span> Словарь</a>
+        <a href="#dossier" data-nav="dossier"><span class="nav-icon">▦</span> Dossier 1</a>
+        <a href="#reading" data-nav="reading"><span class="nav-icon">◉</span> Чтение и звуки</a>
+        <a href="#numbers" data-nav="numbers"><span class="nav-icon">123</span> Числа 0–100</a>
+        <a href="#conjugation" data-nav="conjugation"><span class="nav-icon">∿</span> Спряжение</a>
         <a href="#errors" data-nav="errors"><span class="nav-icon">↺</span> Мои ошибки <span id="errorBadge" class="nav-count" hidden></span></a>
         <a href="#exam" data-nav="exam"><span class="nav-icon">◎</span> Пробный тест</a>
       </nav>
       <div class="sidebar-bottom">
-        <div class="side-progress"><div class="eyebrow">ВАШ ПРОГРЕСС</div><div class="side-progress-line"><strong id="sidePct">0%</strong><span id="sideCount">0 / 399</span></div><div class="track" role="progressbar" aria-label="Освоенные задания" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="sideTrack"><span></span></div><p>Освоено по последним ответам</p></div>
+        <div class="side-progress"><div class="eyebrow">ВАШ ПРОГРЕСС</div><div class="side-progress-line"><strong id="sidePct">0%</strong><span id="sideCount">0 / 1868</span></div><div class="track" role="progressbar" aria-label="Освоенные задания" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="sideTrack"><span></span></div><p>Освоено по последним ответам</p></div>
         <a class="source-link" href="#about">О курсе и источниках ↗</a>
       </div>
     </aside>
-    <main id="main" tabindex="-1"><header class="topbar"><div><span class="status-dot"></span> <span>Révision A1.1</span></div><span class="topnote">Dossier 0 &amp; 1 · Oct.–Déc. 2026</span><button class="quiet compact" id="settingsBtn" type="button">Настройки</button></header><div id="view" class="view" aria-live="off"></div><footer>Élan · Независимый учебный тренажёр <span><a href="#about">О курсе</a> · Bon courage !</span></footer></main>
+    <main id="main" tabindex="-1"><header class="topbar"><div><span class="status-dot"></span> <span>Révision A1.1</span></div><span class="topnote">Dossier 0 &amp; 1 · Bases du français</span><button class="quiet compact" id="settingsBtn" type="button">Настройки</button></header><div id="view" class="view" aria-live="off"></div><footer>Élan · Независимый учебный тренажёр <span><a href="#about">О курсе</a> · Bon courage !</span></footer></main>
   </div>
-  <dialog id="settingsDialog"><div class="dialog-head"><h2>Настройки</h2><button class="quiet" id="closeSettings" aria-label="Закрыть">✕</button></div><p class="muted">Прогресс хранится только в этом браузере. Можно скачать копию или начать с нуля.</p><div class="stack"><button id="exportBtn" class="secondary">Скачать прогресс (.json)</button><label class="secondary import-label">Загрузить прогресс <input id="importFile" type="file" accept="application/json,.json"></label><button id="resetBtn" class="danger">Сбросить весь прогресс</button><p id="settingsMsg" role="status" class="muted small"></p></div></dialog>
+  <dialog id="settingsDialog"><div class="dialog-head"><h2>Настройки</h2><button class="quiet" id="closeSettings" aria-label="Закрыть">✕</button></div><p class="muted">Прогресс всех разделов хранится только в этом браузере. Скачайте резервную копию перед обновлением или переносом на другое устройство.</p><div class="stack"><button id="exportBtn" class="secondary">Скачать прогресс (.json)</button><label class="secondary import-label">Загрузить прогресс <input id="importFile" type="file" accept="application/json,.json"></label><button id="resetBtn" class="danger">Сбросить весь прогресс</button><p id="settingsMsg" role="status" class="muted small"></p></div></dialog>
   <noscript>Для интерактивных упражнений включите JavaScript в браузере.</noscript>
 </body>
 </html>
