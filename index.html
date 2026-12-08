@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#183b37">
+  <meta name="description" content="Интерактивная подготовка к A1.1: Dossier 0 и Dossier 1, грамматика, словарь, аудирование и пробные тесты.">
+  <title>Élan · Français A1.1</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="data.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Перейти к содержанию</a>
+  <div class="layout">
+    <aside class="sidebar" aria-label="Навигация">
+      <a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">é.</span><span><b>Élan</b><small>FRANÇAIS · A1.1</small></span></a>
+      <div class="nav-label">ПОДГОТОВКА</div>
+      <nav class="navigation" id="nav">
+        <a href="#home" data-nav="home"><span class="nav-icon">⌂</span> Обзор</a>
+        <a href="#lessons" data-nav="lessons"><span class="nav-icon">▤</span> Теория</a>
+        <a href="#practice" data-nav="practice"><span class="nav-icon">✎</span> Тренажёр</a>
+        <a href="#vocab" data-nav="vocab"><span class="nav-icon">▥</span> Словарь</a>
+        <a href="#errors" data-nav="errors"><span class="nav-icon">↺</span> Мои ошибки <span id="errorBadge" class="nav-count" hidden></span></a>
+        <a href="#exam" data-nav="exam"><span class="nav-icon">◎</span> Пробный тест</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="side-progress"><div class="eyebrow">ВАШ ПРОГРЕСС</div><div class="side-progress-line"><strong id="sidePct">0%</strong><span id="sideCount">0 / 399</span></div><div class="track" role="progressbar" aria-label="Освоенные задания" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="sideTrack"><span></span></div><p>Освоено по последним ответам</p></div>
+        <a class="source-link" href="#about">О курсе и источниках ↗</a>
+      </div>
+    </aside>
+    <main id="main" tabindex="-1"><header class="topbar"><div><span class="status-dot"></span> <span>Révision A1.1</span></div><span class="topnote">Dossier 0 &amp; 1 · Oct.–Déc. 2026</span><button class="quiet compact" id="settingsBtn" type="button">Настройки</button></header><div id="view" class="view" aria-live="off"></div><footer>Élan · Независимый учебный тренажёр <span><a href="#about">О курсе</a> · Bon courage !</span></footer></main>
+  </div>
+  <dialog id="settingsDialog"><div class="dialog-head"><h2>Настройки</h2><button class="quiet" id="closeSettings" aria-label="Закрыть">✕</button></div><p class="muted">Прогресс хранится только в этом браузере. Можно скачать копию или начать с нуля.</p><div class="stack"><button id="exportBtn" class="secondary">Скачать прогресс (.json)</button><label class="secondary import-label">Загрузить прогресс <input id="importFile" type="file" accept="application/json,.json"></label><button id="resetBtn" class="danger">Сбросить весь прогресс</button><p id="settingsMsg" role="status" class="muted small"></p></div></dialog>
+  <noscript>Для интерактивных упражнений включите JavaScript в браузере.</noscript>
+</body>
+</html>
